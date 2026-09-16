@@ -17,7 +17,7 @@ I build practical web applications and developer tools with **JavaScript, React,
 | --- | --- |
 | **[MediMart](https://github.com/Hisokak49/Medimart)** | Full-stack medicine e-commerce application with React, Node.js, Express, MongoDB, authentication, and backend workflows. |
 | **[Quick AI](https://github.com/Hisokak49/Quick-AI-)** | PERN-based AI application focused on integrating practical AI capabilities into a web product. |
-| **[NEON-BREAKER](https://github.com/Hisokak49/NEON-BREAKER)** | Browser game demonstrating JavaScript, Canvas, Web Audio, responsive/touch controls, accessibility, testing, and CI. |
+| **[NEON-BREAKER](https://github.com/Hisokak49/NEON-BREAKER)** | Browser game demonstrating JavaScript, HTML5 Canvas, Web Audio, game-state management, browser persistence, and responsive presentation. |
 | **[Vani](https://github.com/Hisokak49/Vani)** | Production-oriented artist portfolio demonstrating Express APIs, protected admin workflows, persistence, file handling, and deployment considerations. |
 | **[Desktop Cat](https://github.com/Hisokak49/desktop-cat-)** | Python desktop utility with interactive states, tests, and automated validation. |
 
